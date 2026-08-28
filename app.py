@@ -9,7 +9,7 @@ def home():
     """
 @app.route("/about")
 def about():
-    return"<h2> RUTHIWK KI RAKHI KATTALEDU ANTA, EVARINA UNTE ADUGU ANI CHEPPADU😎 </h2>"
+    return"<h2> RUTHIWK KI RAKHI KATTALEDU ANTA, EVARINA UNTE ADUGU ANI CHEPPADU </h2>"
 if __name__ == "__main__":
    import os
    port = int(os.environ.get("PORT", 10000))
